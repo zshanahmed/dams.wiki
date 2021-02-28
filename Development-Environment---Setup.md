@@ -1,6 +1,6 @@
 Please follow the following instructions to set up the dev environment:
 
-* Clone the git repository using : `git clone git@github.com:zshanahmed/dams.git`
+* Clone the git repository using : `git clone https://github.com/zshanahmed/dams.git`
 * Change into directory: `cd dams`
 * Install required packages and setup environment
     1. `npm install`

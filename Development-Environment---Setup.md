@@ -14,8 +14,6 @@ Please follow the following instructions to set up the dev environment:
 
 * Client side will run on `https://localhost:3000` whereas server side will run on `https://localhost:5000`
 
-***
-
 ## Sonarqube (Automated Continual Code Inspection)
 * `brew install sonarqube`
 * `sonar console`

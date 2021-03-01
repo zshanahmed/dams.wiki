@@ -18,4 +18,12 @@ Please follow the following instructions to set up the dev environment:
 
 ## Sonarqube (Automated Continual Code Inspection)
 * `brew install sonarqube`
-* username: admin, password: admin
+* `sonar console`
+* Go to `http://localhost:9000` as soon as server is launched in the console
+* Username: admin, Password: admin
+* Download and install Sonar Scanner from [here](http://localhost:9000/documentation/analysis/scan/sonarscanner/)
+* `sonar-scanner \
+  -Dsonar.projectKey=dams \
+  -Dsonar.sources=. \
+  -Dsonar.host.url=http://localhost:9000 \
+  -Dsonar.login=326146c6e5b3045b17090516322a68f2505d12a1`
